@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-wrapper">
+    <div class="start-screen" id="start-screen">
+      <h1>🧠 Ultimate Quiz Challenge</h1>
+      <p>Test your web development knowledge!</p>
+      <button id="start-btn">Start Quiz 🚀</button>
+    </div>
+
+    <div class="quiz-container hidden" id="quiz-container">
+      <div class="quiz-header">
+        <div id="progress-bar"><div id="progress"></div></div>
+        <div class="timer">⏱️ Time: <span id="time">15</span>s</div>
+      </div>
+
+      <div id="quiz"></div>
+      <button id="next-btn">Next ➡️</button>
+    </div>
+
+    <div class="result-screen hidden" id="result-screen">
+      <h2 id="result-title"></h2>
+      <p id="result-text"></p>
+      <div class="score-card">
+        <p>Your Score: <span id="score"></span></p>
+        <p>Total Questions: <span id="total"></span></p>
+      </div>
+      <div class="result-actions">
+        <button id="restart-btn">🔁 Retake Quiz</button>
+        <button id="history-btn">📜 View History</button>
+      </div>
+    </div>
+
+    <div class="history-screen hidden" id="history-screen">
+      <h2>📜 Quiz History</h2>
+      <ul id="history-list"></ul>
+      <button id="back-btn">⬅️ Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
